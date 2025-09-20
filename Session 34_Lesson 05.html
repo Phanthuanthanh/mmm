@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Session 34_Lesson 05.css">
+</head>
+<body>
+    <h1>Danh sách nhân viên Rikkei</h1>
+    <div class="input-container">
+        <div>
+            <div>
+                <label for="employeeName">tên nhân viên</label>
+                <input type="text" id="employeeName" placeholder="">
+                <label for="employeeRole">chức vụ</label>
+                <input type="text" id="employeeRole" placeholder="">
+            </div>
+            <div>
+                <button onclick="addEmployee()">thêm nhân viên</button>
+            </div>
+        </div>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Tên</th>
+                <th>Chức vụ</th>
+            </tr>
+        </thead>
+        <tbody id="employeeList"></tbody>
+    </table>
+    <script src="./Session 34_Lesson 05.js"></script>
+</body>
+</html>
